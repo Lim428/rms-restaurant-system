@@ -1,0 +1,185 @@
+[
+  {
+    "id": 1,
+    "customer": "Lim",
+    "order_ids": [
+      1
+    ],
+    "total": 12.5,
+    "ts": "2025-10-29T04:11:18",
+    "method": "cash"
+  },
+  {
+    "id": 2,
+    "customer": "Liaw",
+    "order_ids": [
+      2,
+      3,
+      4,
+      5
+    ],
+    "total": 53.8,
+    "method": "bank",
+    "ts": "2025-10-29T04:38:45"
+  },
+  {
+    "id": 3,
+    "customer": "Liaw",
+    "order_ids": [
+      6
+    ],
+    "total": 12.9,
+    "method": "cash",
+    "ts": "2025-10-29T04:56:23"
+  },
+  {
+    "id": 4,
+    "customer": "Lim",
+    "order_ids": [
+      7
+    ],
+    "total": 13.9,
+    "method": "bank",
+    "ts": "2025-10-29T04:56:56"
+  },
+  {
+    "id": 5,
+    "customer": "lim",
+    "order_ids": [
+      8,
+      9
+    ],
+    "total": 27.8,
+    "method": "cash",
+    "ts": "2025-10-29T23:33:19"
+  },
+  {
+    "id": 6,
+    "customer": "gg",
+    "order_ids": [
+      10
+    ],
+    "total": 51.6,
+    "method": "cash",
+    "ts": "2025-10-30T00:31:09"
+  },
+  {
+    "id": 7,
+    "customer": "Celest Chong Xue En",
+    "order_ids": [
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19
+    ],
+    "total": 815.5,
+    "method": "touchngo",
+    "ts": "2025-10-30T01:31:38"
+  },
+  {
+    "id": 8,
+    "customer": "gg",
+    "order_ids": [
+      20,
+      21
+    ],
+    "total": 64.5,
+    "method": "cash",
+    "ts": "2025-10-30T17:15:44"
+  },
+  {
+    "id": 9,
+    "customer": "gg",
+    "order_ids": [
+      22,
+      23,
+      24,
+      25
+    ],
+    "total": 55.6,
+    "method": "bank",
+    "ts": "2025-10-30T17:22:47"
+  },
+  {
+    "id": 10,
+    "customer": "gg",
+    "order_ids": [
+      26,
+      27,
+      28
+    ],
+    "total": 39.7,
+    "method": "cash",
+    "ts": "2025-10-30T18:01:48"
+  },
+  {
+    "id": 11,
+    "customer": "gg",
+    "order_ids": [
+      29
+    ],
+    "total": 38.7,
+    "method": "bank",
+    "ts": "2025-10-30T19:19:53"
+  },
+  {
+    "id": 12,
+    "customer": "gg",
+    "order_ids": [
+      31,
+      32,
+      33,
+      34,
+      35,
+      36
+    ],
+    "total": 102.2,
+    "method": "cash",
+    "ts": "2025-10-30T22:14:00"
+  },
+  {
+    "id": 13,
+    "customer": "gg",
+    "order_ids": [
+      37
+    ],
+    "total": 12.9,
+    "method": "cash",
+    "ts": "2025-10-30T22:24:53"
+  },
+  {
+    "id": 14,
+    "customer": "gg",
+    "order_ids": [
+      38
+    ],
+    "total": 12.9,
+    "method": "cash",
+    "ts": "2025-10-30T22:26:33"
+  },
+  {
+    "id": 15,
+    "customer": "gg",
+    "order_ids": [
+      39
+    ],
+    "total": 13.9,
+    "method": "cash",
+    "ts": "2025-11-01T15:30:05"
+  },
+  {
+    "id": 16,
+    "customer": "gg",
+    "order_ids": [
+      41,
+      42
+    ],
+    "total": 27.8,
+    "method": "touchngo",
+    "ts": "2025-11-01T17:48:18"
+  }
+]

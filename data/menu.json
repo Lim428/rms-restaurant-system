@@ -1,0 +1,37 @@
+[
+  {
+    "name": "Spaghetti",
+    "price": 12.9,
+    "photo": "C:\\Users\\user\\OneDrive\\Documents\\HD\\data\\uploads\\Spaghetti_2.jpg",
+    "id": 1,
+    "category": "Noodle"
+  },
+  {
+    "name": "Burger",
+    "price": 14.9,
+    "photo": "C:\\Users\\user\\OneDrive\\Documents\\HD\\data\\uploads\\burger.jpg",
+    "id": 2,
+    "category": "Burger"
+  },
+  {
+    "name": "Salad",
+    "price": 11.9,
+    "photo": "C:\\Users\\user\\OneDrive\\Documents\\HD\\data\\uploads\\salad.jpg",
+    "id": 3,
+    "category": "Dessert"
+  },
+  {
+    "id": 4,
+    "name": "Apple Juice",
+    "price": 13.9,
+    "photo": "C:\\Users\\user\\OneDrive\\Documents\\HD\\data\\uploads\\a.jpg",
+    "category": "Beverage"
+  },
+  {
+    "id": 5,
+    "name": "Chocolate Cake",
+    "price": 12.9,
+    "photo": "C:\\Users\\user\\OneDrive\\Documents\\HD\\data\\uploads\\cake.jpg",
+    "category": "Dessert"
+  }
+]

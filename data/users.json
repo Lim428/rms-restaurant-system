@@ -1,0 +1,47 @@
+[
+  {
+    "id": 1,
+    "role": "admin",
+    "email": "lim@admin.com",
+    "name": "lim",
+    "salt": "746c7ed5dca089e6a3da39076a63b495",
+    "pw_hash": "3198198c510d48c62d8b785e348fe93a234f6e623e00cc12d9b3f64a1b2a4c75",
+    "active": true
+  },
+  {
+    "id": 2,
+    "role": "admin",
+    "email": "abc@admin.com",
+    "name": "abc",
+    "salt": "99dd2dd095586c8a739aa182cffecd31",
+    "pw_hash": "7dca7b79ea80fbda37c5526b55d21e1449b15a99c1cf99282cf53fae02d3e393",
+    "active": true
+  },
+  {
+    "id": 3,
+    "role": "chef",
+    "email": "abc@chef.com",
+    "name": "abc",
+    "salt": "f0a509baea93eb27e6949f3375b72867",
+    "pw_hash": "55831d4c8d3cf1ae0a334eb2f0c51e52d74c995d1f3d9e382d275096c8207091",
+    "active": true
+  },
+  {
+    "id": 4,
+    "role": "waiter",
+    "email": "abc@chef.com",
+    "name": "abc",
+    "salt": "9e9cb626942b88f2b226130bc68c5e6d",
+    "pw_hash": "4c668b4c126501b457b8afc86faa0d1b6825db6dfbcc72ed0e9a135ee637a92e",
+    "active": true
+  },
+  {
+    "id": 5,
+    "role": "waiter",
+    "email": "abc@waiter.com",
+    "name": "abc",
+    "salt": "d75ad99613c47103e88c494d6cc7e1ef",
+    "pw_hash": "9199f97e11d80a15dabc96cf98b1a212e7955cb57a7febb02532bcbe82d88b05",
+    "active": true
+  }
+]

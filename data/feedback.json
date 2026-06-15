@@ -1,0 +1,123 @@
+[
+  {
+    "id": 1,
+    "customer": "Lim",
+    "text": "Good",
+    "rating": 5,
+    "ts": "2025-10-29T04:48:17"
+  },
+  {
+    "id": 2,
+    "customer": "lim",
+    "text": "good!",
+    "rating": 5,
+    "ts": "2025-10-29T22:49:58"
+  },
+  {
+    "id": 3,
+    "customer": "gg",
+    "text": "perfect",
+    "rating": 5,
+    "ts": "2025-10-29T23:09:00"
+  },
+  {
+    "id": 4,
+    "customer": "gg",
+    "text": "1",
+    "rating": 4,
+    "ts": "2025-10-30T17:37:28",
+    "env_rating": 4,
+    "food_rating": 3,
+    "service_rating": 4
+  },
+  {
+    "id": 5,
+    "customer": "gg",
+    "text": "22",
+    "rating": 5,
+    "ts": "2025-10-30T17:38:58",
+    "env_rating": 4,
+    "food_rating": 5,
+    "service_rating": 5
+  },
+  {
+    "id": 6,
+    "customer": "gg",
+    "text": "999999",
+    "rating": 5,
+    "ts": "2025-10-30T17:39:03",
+    "env_rating": 4,
+    "food_rating": 5,
+    "service_rating": 5
+  },
+  {
+    "id": 7,
+    "customer": "gg",
+    "text": "fff",
+    "rating": 5,
+    "ts": "2025-10-30T19:24:36",
+    "env_rating": 5,
+    "food_rating": 5,
+    "service_rating": 5
+  },
+  {
+    "id": 8,
+    "customer": "aaa",
+    "text": "wALAO SO RUBBSISH",
+    "rating": 4,
+    "ts": "2025-10-30T21:05:22",
+    "env_rating": 2,
+    "food_rating": 5,
+    "service_rating": 5
+  },
+  {
+    "id": 9,
+    "customer": "aaa",
+    "text": "wALAO SO RUBBSISH",
+    "rating": 4,
+    "ts": "2025-10-30T21:05:25",
+    "env_rating": 2,
+    "food_rating": 5,
+    "service_rating": 5
+  },
+  {
+    "id": 10,
+    "customer": "gg",
+    "text": "haha okla",
+    "rating": 5,
+    "ts": "2025-10-30T22:14:08",
+    "env_rating": 5,
+    "food_rating": 5,
+    "service_rating": 5
+  },
+  {
+    "id": 11,
+    "customer": "gg",
+    "text": "ppp",
+    "rating": 5,
+    "ts": "2025-10-30T22:26:06",
+    "env_rating": 5,
+    "food_rating": 5,
+    "service_rating": 5
+  },
+  {
+    "id": 12,
+    "customer": "gg",
+    "text": "[Spaghetti] bad",
+    "rating": 5,
+    "ts": "2025-10-30T22:51:19",
+    "env_rating": 4,
+    "food_rating": 5,
+    "service_rating": 5
+  },
+  {
+    "id": 13,
+    "customer": "gg",
+    "text": "tt",
+    "rating": 5,
+    "ts": "2025-11-01T17:48:24",
+    "env_rating": 5,
+    "food_rating": 5,
+    "service_rating": 5
+  }
+]
